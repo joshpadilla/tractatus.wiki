@@ -1,4 +1,4 @@
-Welcome to the tractatus wiki!
+Welcome to the Tractatus wiki!
 
 # References for Coq
 
